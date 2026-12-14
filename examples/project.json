@@ -1,0 +1,20 @@
+{
+  "label": "SAMPLE DATA, not on-chain results",
+  "project_id": "sample-grant-1",
+  "milestones": [
+    {
+      "title": "Contract deployed",
+      "amount": 300000000000000000,
+      "criteria": "The explorer page shows the contract address deployed and the repository README links the same address."
+    },
+    {
+      "title": "Demo live",
+      "amount": 200000000000000000,
+      "criteria": "The demo page loads publicly and the repository README links the live demo URL."
+    }
+  ],
+  "claim_urls": [
+    "https://example.com/explorer",
+    "https://example.com/repo-readme"
+  ]
+}
